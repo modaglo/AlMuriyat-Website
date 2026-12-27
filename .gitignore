@@ -1,0 +1,23 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+data/.runtime_secret
+data/.runtime_secret.tmp
+data/.server.pid
+
+# Databases, dumps & backups (never commit member data!)
+data/*.sqlite3
+data/*.sqlite3-wal
+data/*.sqlite3-shm
+*.sql
+*.dump
+*backup*.json
+
+# Python & caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.log
